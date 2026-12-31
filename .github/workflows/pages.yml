@@ -24,7 +24,7 @@ jobs:
       - name: Join the APK parts
         run: |
           mkdir _site
-          cp index.html logo.png icon.png _site/
+          cp index.html privacy.html logo.png icon.png _site/
           cat TodaysMaze.apk.[0-9] > _site/TodaysMaze.apk
           unzip -tq _site/TodaysMaze.apk
           sha256sum _site/TodaysMaze.apk
